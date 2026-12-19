@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-13T06:48:25Z",
+  "generated_at": "2026-12-19T20:08:50Z",
   "source": "CDC FluView via CMU Delphi API",
   "states": {
     "AL": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 362,
-        "total_patients": 41152,
-        "percent_ili": 0.879666
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -184,6 +177,13 @@
         "ilitotal": 2973,
         "total_patients": 71037,
         "percent_ili": 4.18514
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2615,
+        "total_patients": 64637,
+        "percent_ili": 4.04567
       }
     ],
     "AK": [
@@ -556,13 +556,6 @@
     ],
     "AR": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 72,
-        "total_patients": 8915,
-        "percent_ili": 0.807628
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 60,
@@ -712,9 +705,9 @@
       {
         "epiweek": 202645,
         "week_start": "2026-11-08",
-        "ilitotal": 310,
-        "total_patients": 9619,
-        "percent_ili": 3.22279
+        "ilitotal": 343,
+        "total_patients": 10118,
+        "percent_ili": 3.39
       },
       {
         "epiweek": 202646,
@@ -736,16 +729,16 @@
         "ilitotal": 405,
         "total_patients": 11048,
         "percent_ili": 3.66582
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 393,
+        "total_patients": 10261,
+        "percent_ili": 3.83004
       }
     ],
     "CA": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 6170,
-        "total_patients": 255253,
-        "percent_ili": 2.41721
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -903,33 +896,33 @@
       {
         "epiweek": 202646,
         "week_start": "2026-11-15",
-        "ilitotal": 13891,
+        "ilitotal": 13908,
         "total_patients": 277580,
-        "percent_ili": 5.00432
+        "percent_ili": 5.01045
       },
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 13499,
+        "ilitotal": 13542,
         "total_patients": 225019,
-        "percent_ili": 5.99905
+        "percent_ili": 6.01816
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 14597,
-        "total_patients": 262288,
-        "percent_ili": 5.56526
+        "ilitotal": 15912,
+        "total_patients": 279847,
+        "percent_ili": 5.68596
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 15896,
+        "total_patients": 272895,
+        "percent_ili": 5.82495
       }
     ],
     "CO": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 568,
-        "total_patients": 50821,
-        "percent_ili": 1.11765
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -1104,6 +1097,13 @@
         "ilitotal": 3154,
         "total_patients": 55967,
         "percent_ili": 5.63546
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 3176,
+        "total_patients": 54485,
+        "percent_ili": 5.82913
       }
     ],
     "CT": [
@@ -1292,34 +1292,6 @@
     ],
     "DE": [
       {
-        "epiweek": 202620,
-        "week_start": "2026-05-17",
-        "ilitotal": 43,
-        "total_patients": 10270,
-        "percent_ili": 0.418695
-      },
-      {
-        "epiweek": 202621,
-        "week_start": "2026-05-24",
-        "ilitotal": 29,
-        "total_patients": 10023,
-        "percent_ili": 0.289335
-      },
-      {
-        "epiweek": 202622,
-        "week_start": "2026-05-31",
-        "ilitotal": 36,
-        "total_patients": 10373,
-        "percent_ili": 0.347055
-      },
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 39,
-        "total_patients": 10337,
-        "percent_ili": 0.377285
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 33,
@@ -1441,37 +1413,65 @@
       {
         "epiweek": 202641,
         "week_start": "2026-10-11",
-        "ilitotal": 48,
-        "total_patients": 7637,
-        "percent_ili": 0.628519
+        "ilitotal": 49,
+        "total_patients": 8248,
+        "percent_ili": 0.594083
       },
       {
         "epiweek": 202642,
         "week_start": "2026-10-18",
         "ilitotal": 39,
-        "total_patients": 6832,
-        "percent_ili": 0.570843
+        "total_patients": 7469,
+        "percent_ili": 0.522158
       },
       {
         "epiweek": 202643,
         "week_start": "2026-10-25",
-        "ilitotal": 52,
-        "total_patients": 6669,
-        "percent_ili": 0.779727
+        "ilitotal": 53,
+        "total_patients": 7750,
+        "percent_ili": 0.683871
       },
       {
         "epiweek": 202644,
         "week_start": "2026-11-01",
         "ilitotal": 63,
-        "total_patients": 6957,
-        "percent_ili": 0.905563
+        "total_patients": 8212,
+        "percent_ili": 0.76717
       },
       {
         "epiweek": 202645,
         "week_start": "2026-11-08",
-        "ilitotal": 52,
-        "total_patients": 5587,
-        "percent_ili": 0.930732
+        "ilitotal": 53,
+        "total_patients": 6826,
+        "percent_ili": 0.776443
+      },
+      {
+        "epiweek": 202646,
+        "week_start": "2026-11-15",
+        "ilitotal": 74,
+        "total_patients": 6871,
+        "percent_ili": 1.07699
+      },
+      {
+        "epiweek": 202647,
+        "week_start": "2026-11-22",
+        "ilitotal": 88,
+        "total_patients": 5625,
+        "percent_ili": 1.56444
+      },
+      {
+        "epiweek": 202648,
+        "week_start": "2026-11-29",
+        "ilitotal": 108,
+        "total_patients": 6477,
+        "percent_ili": 1.66744
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 94,
+        "total_patients": 6142,
+        "percent_ili": 1.53045
       }
     ],
     "FL": [
@@ -1660,13 +1660,6 @@
     ],
     "GA": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 1195,
-        "total_patients": 81461,
-        "percent_ili": 1.46696
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 1129,
@@ -1840,6 +1833,13 @@
         "ilitotal": 4947,
         "total_patients": 83690,
         "percent_ili": 5.9111
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 4758,
+        "total_patients": 85072,
+        "percent_ili": 5.59291
       }
     ],
     "HI": [
@@ -2028,13 +2028,6 @@
     ],
     "ID": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 223,
-        "total_patients": 21722,
-        "percent_ili": 1.02661
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 233,
@@ -2208,6 +2201,13 @@
         "ilitotal": 1174,
         "total_patients": 25206,
         "percent_ili": 4.65762
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1053,
+        "total_patients": 22220,
+        "percent_ili": 4.73897
       }
     ],
     "IL": [
@@ -2396,13 +2396,6 @@
     ],
     "IN": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 502,
-        "total_patients": 68454,
-        "percent_ili": 0.733339
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 477,
@@ -2576,6 +2569,13 @@
         "ilitotal": 3118,
         "total_patients": 79194,
         "percent_ili": 3.93717
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2619,
+        "total_patients": 65632,
+        "percent_ili": 3.99043
       }
     ],
     "IA": [
@@ -2948,13 +2948,6 @@
     ],
     "KY": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 399,
-        "total_patients": 133921,
-        "percent_ili": 0.297937
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 319,
@@ -3118,26 +3111,26 @@
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 4161,
-        "total_patients": 102002,
-        "percent_ili": 4.07933
+        "ilitotal": 4167,
+        "total_patients": 102499,
+        "percent_ili": 4.06541
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 4643,
-        "total_patients": 137833,
-        "percent_ili": 3.36857
+        "ilitotal": 4654,
+        "total_patients": 138555,
+        "percent_ili": 3.35895
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 3911,
+        "total_patients": 128812,
+        "percent_ili": 3.03621
       }
     ],
     "LA": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 392,
-        "total_patients": 40033,
-        "percent_ili": 0.979192
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -3312,16 +3305,16 @@
         "ilitotal": 3005,
         "total_patients": 39519,
         "percent_ili": 7.60394
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2842,
+        "total_patients": 41253,
+        "percent_ili": 6.8892
       }
     ],
     "ME": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 59,
-        "total_patients": 14922,
-        "percent_ili": 0.395389
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -3496,16 +3489,16 @@
         "ilitotal": 445,
         "total_patients": 14124,
         "percent_ili": 3.15067
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 506,
+        "total_patients": 14505,
+        "percent_ili": 3.48845
       }
     ],
     "MD": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 636,
-        "total_patients": 53418,
-        "percent_ili": 1.19061
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -3628,58 +3621,65 @@
       {
         "epiweek": 202641,
         "week_start": "2026-10-11",
-        "ilitotal": 835,
-        "total_patients": 54051,
-        "percent_ili": 1.54484
+        "ilitotal": 840,
+        "total_patients": 54120,
+        "percent_ili": 1.55211
       },
       {
         "epiweek": 202642,
         "week_start": "2026-10-18",
-        "ilitotal": 893,
-        "total_patients": 53809,
-        "percent_ili": 1.65957
+        "ilitotal": 894,
+        "total_patients": 53839,
+        "percent_ili": 1.66051
       },
       {
         "epiweek": 202643,
         "week_start": "2026-10-25",
         "ilitotal": 1060,
-        "total_patients": 53674,
-        "percent_ili": 1.97489
+        "total_patients": 53704,
+        "percent_ili": 1.97378
       },
       {
         "epiweek": 202644,
         "week_start": "2026-11-01",
-        "ilitotal": 1215,
-        "total_patients": 55382,
-        "percent_ili": 2.19385
+        "ilitotal": 1219,
+        "total_patients": 55417,
+        "percent_ili": 2.19969
       },
       {
         "epiweek": 202645,
         "week_start": "2026-11-08",
-        "ilitotal": 1163,
-        "total_patients": 55310,
-        "percent_ili": 2.10269
+        "ilitotal": 1175,
+        "total_patients": 55365,
+        "percent_ili": 2.12228
       },
       {
         "epiweek": 202646,
         "week_start": "2026-11-15",
-        "ilitotal": 1468,
-        "total_patients": 54616,
-        "percent_ili": 2.68786
+        "ilitotal": 1474,
+        "total_patients": 54672,
+        "percent_ili": 2.69608
       },
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 1663,
-        "total_patients": 50844,
-        "percent_ili": 3.27079
+        "ilitotal": 1675,
+        "total_patients": 51026,
+        "percent_ili": 3.28264
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 1980,
-        "total_patients": 53884,
-        "percent_ili": 3.67456
+        "ilitotal": 2022,
+        "total_patients": 54710,
+        "percent_ili": 3.69585
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2009,
+        "total_patients": 54714,
+        "percent_ili": 3.67182
       }
     ],
     "MA": [
@@ -3868,13 +3868,6 @@
     ],
     "MI": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 622,
-        "total_patients": 107177,
-        "percent_ili": 0.580348
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 620,
@@ -4046,18 +4039,18 @@
         "epiweek": 202648,
         "week_start": "2026-11-29",
         "ilitotal": 6056,
-        "total_patients": 123017,
-        "percent_ili": 4.9229
+        "total_patients": 123680,
+        "percent_ili": 4.89651
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 5815,
+        "total_patients": 121379,
+        "percent_ili": 4.79078
       }
     ],
     "MN": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 222,
-        "total_patients": 47299,
-        "percent_ili": 0.469355
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -4216,8 +4209,8 @@
         "epiweek": 202646,
         "week_start": "2026-11-15",
         "ilitotal": 687,
-        "total_patients": 44178,
-        "percent_ili": 1.55507
+        "total_patients": 44229,
+        "percent_ili": 1.55328
       },
       {
         "epiweek": 202647,
@@ -4229,19 +4222,19 @@
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 955,
-        "total_patients": 44951,
-        "percent_ili": 2.12454
+        "ilitotal": 958,
+        "total_patients": 45034,
+        "percent_ili": 2.12728
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1023,
+        "total_patients": 42518,
+        "percent_ili": 2.40604
       }
     ],
     "MS": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 118,
-        "total_patients": 15831,
-        "percent_ili": 0.745373
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -4392,40 +4385,40 @@
       {
         "epiweek": 202645,
         "week_start": "2026-11-08",
-        "ilitotal": 721,
-        "total_patients": 17446,
-        "percent_ili": 4.13275
+        "ilitotal": 732,
+        "total_patients": 18035,
+        "percent_ili": 4.05877
       },
       {
         "epiweek": 202646,
         "week_start": "2026-11-15",
-        "ilitotal": 858,
-        "total_patients": 17924,
-        "percent_ili": 4.78688
+        "ilitotal": 868,
+        "total_patients": 18498,
+        "percent_ili": 4.6924
       },
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 855,
-        "total_patients": 16252,
-        "percent_ili": 5.26089
+        "ilitotal": 857,
+        "total_patients": 16497,
+        "percent_ili": 5.19488
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 774,
-        "total_patients": 17345,
-        "percent_ili": 4.46238
+        "ilitotal": 789,
+        "total_patients": 17886,
+        "percent_ili": 4.41127
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 685,
+        "total_patients": 16699,
+        "percent_ili": 4.10204
       }
     ],
     "MO": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 122,
-        "total_patients": 22754,
-        "percent_ili": 0.536169
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -4600,16 +4593,16 @@
         "ilitotal": 1888,
         "total_patients": 48268,
         "percent_ili": 3.91149
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1788,
+        "total_patients": 46035,
+        "percent_ili": 3.884
       }
     ],
     "MT": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 34,
-        "total_patients": 6183,
-        "percent_ili": 0.549895
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -4784,16 +4777,16 @@
         "ilitotal": 139,
         "total_patients": 6629,
         "percent_ili": 2.09685
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 107,
+        "total_patients": 6476,
+        "percent_ili": 1.65225
       }
     ],
     "NE": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 75,
-        "total_patients": 15613,
-        "percent_ili": 0.480369
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -4958,26 +4951,26 @@
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 502,
-        "total_patients": 15229,
-        "percent_ili": 3.29634
+        "ilitotal": 510,
+        "total_patients": 15750,
+        "percent_ili": 3.2381
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 610,
-        "total_patients": 15798,
-        "percent_ili": 3.86125
+        "ilitotal": 676,
+        "total_patients": 16312,
+        "percent_ili": 4.14419
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 754,
+        "total_patients": 16034,
+        "percent_ili": 4.70251
       }
     ],
     "NV": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 456,
-        "total_patients": 37380,
-        "percent_ili": 1.2199
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -5094,64 +5087,71 @@
         "epiweek": 202640,
         "week_start": "2026-10-04",
         "ilitotal": 746,
-        "total_patients": 39459,
-        "percent_ili": 1.89057
+        "total_patients": 39460,
+        "percent_ili": 1.89052
       },
       {
         "epiweek": 202641,
         "week_start": "2026-10-11",
         "ilitotal": 840,
-        "total_patients": 38972,
-        "percent_ili": 2.15539
+        "total_patients": 38973,
+        "percent_ili": 2.15534
       },
       {
         "epiweek": 202642,
         "week_start": "2026-10-18",
         "ilitotal": 1097,
-        "total_patients": 40391,
-        "percent_ili": 2.71595
+        "total_patients": 40395,
+        "percent_ili": 2.71568
       },
       {
         "epiweek": 202643,
         "week_start": "2026-10-25",
         "ilitotal": 1067,
-        "total_patients": 38539,
-        "percent_ili": 2.76862
+        "total_patients": 38543,
+        "percent_ili": 2.76834
       },
       {
         "epiweek": 202644,
         "week_start": "2026-11-01",
-        "ilitotal": 1174,
-        "total_patients": 38704,
-        "percent_ili": 3.03328
+        "ilitotal": 1176,
+        "total_patients": 38706,
+        "percent_ili": 3.03829
       },
       {
         "epiweek": 202645,
         "week_start": "2026-11-08",
         "ilitotal": 1386,
-        "total_patients": 39154,
-        "percent_ili": 3.53987
+        "total_patients": 39280,
+        "percent_ili": 3.52851
       },
       {
         "epiweek": 202646,
         "week_start": "2026-11-15",
         "ilitotal": 1550,
-        "total_patients": 39864,
-        "percent_ili": 3.88822
+        "total_patients": 39955,
+        "percent_ili": 3.87936
       },
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 1552,
-        "total_patients": 35968,
-        "percent_ili": 4.31495
+        "ilitotal": 1555,
+        "total_patients": 36091,
+        "percent_ili": 4.30855
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 1638,
-        "total_patients": 41452,
-        "percent_ili": 3.95156
+        "ilitotal": 1662,
+        "total_patients": 41889,
+        "percent_ili": 3.96763
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1595,
+        "total_patients": 41011,
+        "percent_ili": 3.8892
       }
     ],
     "NH": [
@@ -5340,13 +5340,6 @@
     ],
     "NJ": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 636,
-        "total_patients": 27308,
-        "percent_ili": 2.32899
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 627,
@@ -5520,16 +5513,16 @@
         "ilitotal": 1826,
         "total_patients": 28763,
         "percent_ili": 6.34843
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1700,
+        "total_patients": 27953,
+        "percent_ili": 6.08164
       }
     ],
     "NM": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 143,
-        "total_patients": 14285,
-        "percent_ili": 1.00105
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -5704,6 +5697,13 @@
         "ilitotal": 1283,
         "total_patients": 16618,
         "percent_ili": 7.72054
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1438,
+        "total_patients": 16362,
+        "percent_ili": 8.78866
       }
     ],
     "NY": [
@@ -5892,13 +5892,6 @@
     ],
     "NC": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 782,
-        "total_patients": 91417,
-        "percent_ili": 0.855421
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 686,
@@ -6063,25 +6056,25 @@
         "epiweek": 202647,
         "week_start": "2026-11-22",
         "ilitotal": 3811,
-        "total_patients": 97149,
-        "percent_ili": 3.92284
+        "total_patients": 97230,
+        "percent_ili": 3.91957
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 4209,
-        "total_patients": 103278,
-        "percent_ili": 4.07541
+        "ilitotal": 4219,
+        "total_patients": 103599,
+        "percent_ili": 4.07243
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 4162,
+        "total_patients": 100960,
+        "percent_ili": 4.12242
       }
     ],
     "ND": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 38,
-        "total_patients": 16679,
-        "percent_ili": 0.227831
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -6256,16 +6249,16 @@
         "ilitotal": 196,
         "total_patients": 18984,
         "percent_ili": 1.03245
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 235,
+        "total_patients": 18661,
+        "percent_ili": 1.25931
       }
     ],
     "OH": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 416,
-        "total_patients": 38788,
-        "percent_ili": 1.0725
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -6431,15 +6424,22 @@
         "epiweek": 202647,
         "week_start": "2026-11-22",
         "ilitotal": 1838,
-        "total_patients": 43628,
-        "percent_ili": 4.21289
+        "total_patients": 43666,
+        "percent_ili": 4.20922
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 2146,
-        "total_patients": 46719,
-        "percent_ili": 4.59342
+        "ilitotal": 2351,
+        "total_patients": 49980,
+        "percent_ili": 4.70388
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2471,
+        "total_patients": 47922,
+        "percent_ili": 5.1563
       }
     ],
     "OK": [
@@ -6812,13 +6812,6 @@
     ],
     "PA": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 595,
-        "total_patients": 80928,
-        "percent_ili": 0.735221
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 510,
@@ -6992,16 +6985,16 @@
         "ilitotal": 2729,
         "total_patients": 88556,
         "percent_ili": 3.08167
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2582,
+        "total_patients": 84842,
+        "percent_ili": 3.0433
       }
     ],
     "RI": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 55,
-        "total_patients": 8848,
-        "percent_ili": 0.621609
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -7176,16 +7169,16 @@
         "ilitotal": 252,
         "total_patients": 7608,
         "percent_ili": 3.3123
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 243,
+        "total_patients": 7395,
+        "percent_ili": 3.286
       }
     ],
     "SC": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 391,
-        "total_patients": 28945,
-        "percent_ili": 1.35084
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -7360,6 +7353,13 @@
         "ilitotal": 1859,
         "total_patients": 19131,
         "percent_ili": 9.71721
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1589,
+        "total_patients": 18021,
+        "percent_ili": 8.81749
       }
     ],
     "SD": [
@@ -7548,13 +7548,6 @@
     ],
     "TN": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 309,
-        "total_patients": 31635,
-        "percent_ili": 0.976766
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 278,
@@ -7728,6 +7721,13 @@
         "ilitotal": 3498,
         "total_patients": 52209,
         "percent_ili": 6.69999
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 2903,
+        "total_patients": 48651,
+        "percent_ili": 5.96699
       }
     ],
     "TX": [
@@ -8100,13 +8100,6 @@
     ],
     "VT": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 48,
-        "total_patients": 6042,
-        "percent_ili": 0.794439
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 49,
@@ -8280,16 +8273,16 @@
         "ilitotal": 98,
         "total_patients": 5273,
         "percent_ili": 1.85852
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 90,
+        "total_patients": 5425,
+        "percent_ili": 1.65899
       }
     ],
     "VA": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 1457,
-        "total_patients": 114887,
-        "percent_ili": 1.2682
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -8464,16 +8457,16 @@
         "ilitotal": 6851,
         "total_patients": 138353,
         "percent_ili": 4.95183
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 6878,
+        "total_patients": 133170,
+        "percent_ili": 5.16483
       }
     ],
     "WA": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 880,
-        "total_patients": 110526,
-        "percent_ili": 0.796193
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -8648,16 +8641,16 @@
         "ilitotal": 5343,
         "total_patients": 167396,
         "percent_ili": 3.19183
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 4615,
+        "total_patients": 161981,
+        "percent_ili": 2.8491
       }
     ],
     "WV": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 125,
-        "total_patients": 12635,
-        "percent_ili": 0.989315
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -8822,26 +8815,26 @@
       {
         "epiweek": 202647,
         "week_start": "2026-11-22",
-        "ilitotal": 263,
-        "total_patients": 7404,
-        "percent_ili": 3.55213
+        "ilitotal": 276,
+        "total_patients": 7552,
+        "percent_ili": 3.65466
       },
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 475,
-        "total_patients": 12220,
-        "percent_ili": 3.88707
+        "ilitotal": 503,
+        "total_patients": 13179,
+        "percent_ili": 3.81668
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 443,
+        "total_patients": 12627,
+        "percent_ili": 3.50836
       }
     ],
     "WI": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 182,
-        "total_patients": 50111,
-        "percent_ili": 0.363194
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -9013,9 +9006,16 @@
       {
         "epiweek": 202648,
         "week_start": "2026-11-29",
-        "ilitotal": 616,
-        "total_patients": 45584,
-        "percent_ili": 1.35135
+        "ilitotal": 627,
+        "total_patients": 47326,
+        "percent_ili": 1.32485
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 697,
+        "total_patients": 45761,
+        "percent_ili": 1.52313
       }
     ],
     "WY": [
@@ -9204,13 +9204,6 @@
     ],
     "DC": [
       {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 113,
-        "total_patients": 5826,
-        "percent_ili": 1.93958
-      },
-      {
         "epiweek": 202624,
         "week_start": "2026-06-14",
         "ilitotal": 94,
@@ -9384,16 +9377,16 @@
         "ilitotal": 333,
         "total_patients": 6809,
         "percent_ili": 4.89059
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 358,
+        "total_patients": 6849,
+        "percent_ili": 5.22704
       }
     ],
     "PR": [
-      {
-        "epiweek": 202623,
-        "week_start": "2026-06-07",
-        "ilitotal": 309,
-        "total_patients": 15476,
-        "percent_ili": 1.99664
-      },
       {
         "epiweek": 202624,
         "week_start": "2026-06-14",
@@ -9568,6 +9561,13 @@
         "ilitotal": 1491,
         "total_patients": 30217,
         "percent_ili": 4.93431
+      },
+      {
+        "epiweek": 202649,
+        "week_start": "2026-12-06",
+        "ilitotal": 1415,
+        "total_patients": 28461,
+        "percent_ili": 4.97172
       }
     ],
     "VI": [
